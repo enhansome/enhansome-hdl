@@ -22,11 +22,11 @@
                     "id": 7454197,
                     "language": "C++",
                     "license": "ISC",
-                    "last_commit": "2026-11-27T22:09:15Z",
-                    "open_issues": 599,
+                    "last_commit": "2026-11-28T02:18:15Z",
+                    "open_issues": 602,
                     "owner": "YosysHQ",
                     "repo": "yosys",
-                    "stars": 4929,
+                    "stars": 4932,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:44:10.806Z"
@@ -43,11 +43,11 @@
                     "id": 16267,
                     "language": "Verilog",
                     "license": "GPL-2.0",
-                    "last_commit": "2026-11-25T09:05:15Z",
-                    "open_issues": 233,
+                    "last_commit": "2026-11-28T20:20:21Z",
+                    "open_issues": 236,
                     "owner": "steveicarus",
                     "repo": "iverilog",
-                    "stars": 3760,
+                    "stars": 3762,
                     "topics": []
                   },
                   "first_seen": "2026-10-28T22:30:56.141Z"
@@ -71,11 +71,11 @@
                     "id": 46439446,
                     "language": "VHDL",
                     "license": "GPL-2.0",
-                    "last_commit": "2026-11-27T06:49:27Z",
-                    "open_issues": 333,
+                    "last_commit": "2026-11-28T15:31:55Z",
+                    "open_issues": 335,
                     "owner": "ghdl",
                     "repo": "ghdl",
-                    "stars": 2935,
+                    "stars": 2936,
                     "topics": [
                       "compiler",
                       "gcc",
@@ -102,8 +102,8 @@
                     "id": 2715244,
                     "language": "C",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-17T21:43:20Z",
-                    "open_issues": 154,
+                    "last_commit": "2026-11-28T12:49:13Z",
+                    "open_issues": 153,
                     "owner": "nickg",
                     "repo": "nvc",
                     "stars": 909,
@@ -247,7 +247,7 @@
                     "language": "VHDL",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-13T13:23:07Z",
-                    "open_issues": 12,
+                    "open_issues": 13,
                     "owner": "open-logic",
                     "repo": "open-logic",
                     "stars": 1040,
@@ -278,7 +278,7 @@
                     "open_issues": 38,
                     "owner": "fpganinja",
                     "repo": "taxi",
-                    "stars": 1028,
+                    "stars": 1029,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:44:10.806Z"
@@ -400,7 +400,7 @@
                     "open_issues": 46,
                     "owner": "zachjs",
                     "repo": "sv2v",
-                    "stars": 763,
+                    "stars": 765,
                     "topics": [
                       "conversion",
                       "systemverilog",
@@ -620,7 +620,7 @@
                     "open_issues": 11,
                     "owner": "janestreet",
                     "repo": "hardcaml",
-                    "stars": 1191,
+                    "stars": 1192,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:44:10.806Z"
@@ -1217,7 +1217,7 @@
                     "language": "Rust",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-28T00:24:13Z",
-                    "open_issues": 149,
+                    "open_issues": 150,
                     "owner": "veryl-lang",
                     "repo": "veryl",
                     "stars": 1070,
@@ -1552,7 +1552,7 @@
                 "id": 161163450,
                 "language": "C++",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-26T15:24:54Z",
+                "last_commit": "2026-11-28T14:19:20Z",
                 "open_issues": 3,
                 "owner": "asyncvlsi",
                 "repo": "act",
@@ -1718,8 +1718,8 @@
                 "id": 130754579,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T01:18:52Z",
-                "open_issues": 3,
+                "last_commit": "2026-11-28T18:20:01Z",
+                "open_issues": 2,
                 "owner": "masc-ucsc",
                 "repo": "livehd",
                 "stars": 260,
@@ -1803,11 +1803,11 @@
                 "id": 7454197,
                 "language": "C++",
                 "license": "ISC",
-                "last_commit": "2026-11-27T22:09:15Z",
-                "open_issues": 599,
+                "last_commit": "2026-11-28T02:18:15Z",
+                "open_issues": 602,
                 "owner": "YosysHQ",
                 "repo": "yosys",
-                "stars": 4929,
+                "stars": 4932,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:44:10.806Z"
@@ -1824,7 +1824,7 @@
                 "id": 38118370,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T00:41:04Z",
+                "last_commit": "2026-11-28T05:38:46Z",
                 "open_issues": 144,
                 "owner": "verilog-to-routing",
                 "repo": "vtr-verilog-to-routing",
@@ -1866,7 +1866,7 @@
                 "open_issues": 210,
                 "owner": "wavedrom",
                 "repo": "wavedrom",
-                "stars": 3531,
+                "stars": 3532,
                 "topics": [
                   "diagram",
                   "hacktoberfest",
@@ -1919,7 +1919,7 @@
                 "open_issues": 19,
                 "owner": "wavedrom",
                 "repo": "bitfield",
-                "stars": 396,
+                "stars": 397,
                 "topics": [
                   "hacktoberfest"
                 ]
@@ -2015,7 +2015,7 @@
                 "open_issues": 13,
                 "owner": "MikePopoloski",
                 "repo": "slang",
-                "stars": 1191,
+                "stars": 1193,
                 "topics": [
                   "compiler",
                   "language-service",
@@ -2124,8 +2124,8 @@
                 "id": 218417034,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T00:12:31Z",
-                "open_issues": 47,
+                "last_commit": "2026-11-28T20:51:33Z",
+                "open_issues": 48,
                 "owner": "chipsalliance",
                 "repo": "Surelog",
                 "stars": 481,
@@ -2164,7 +2164,7 @@
                 "open_issues": 32,
                 "owner": "Nic30",
                 "repo": "hdlConvertor",
-                "stars": 336,
+                "stars": 337,
                 "topics": [
                   "antrl4",
                   "fpga",
@@ -2226,10 +2226,10 @@
                 "language": "Python",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-11-27T23:17:56Z",
-                "open_issues": 398,
+                "open_issues": 399,
                 "owner": "cocotb",
                 "repo": "cocotb",
-                "stars": 2590,
+                "stars": 2591,
                 "topics": [
                   "python",
                   "test",
@@ -2444,7 +2444,7 @@
                 "open_issues": 25,
                 "owner": "dalance",
                 "repo": "svlint",
-                "stars": 395,
+                "stars": 396,
                 "topics": [
                   "lint",
                   "linter",
@@ -2610,7 +2610,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:25:28.342Z",
+    "last_updated": "2026-11-28T23:38:01.616Z",
     "original_repository_info": {
       "archived": false,
       "description": "Hardware Description Languages",
