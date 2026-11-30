@@ -13,12 +13,12 @@ A curated list of amazingly awesome hardware description language projects.
 ## HDL simulators and compilers
 
 * Verilog
-  * [Yosys](https://github.com/YosysHQ/yosys) ⭐ 4,932 | 🐛 602 | 🌐 C++ | 📅 2026-11-28 - RTL synthesis
-  * [Icarus Verilog](https://github.com/steveicarus/iverilog) ⭐ 3,762 | 🐛 236 | 🌐 Verilog | 📅 2026-11-28 - simulator
+  * [Yosys](https://github.com/YosysHQ/yosys) ⭐ 4,934 | 🐛 602 | 🌐 C++ | 📅 2026-11-28 - RTL synthesis
+  * [Icarus Verilog](https://github.com/steveicarus/iverilog) ⭐ 3,764 | 🐛 238 | 🌐 Verilog | 📅 2026-11-29 - simulator
   * [Verilator](https://www.veripool.org/wiki/verilator) Verilog to C++ transpiler
 * VHDL
-  * [GHDL](https://github.com/ghdl/ghdl) ⭐ 2,936 | 🐛 335 | 🌐 VHDL | 📅 2026-11-28 - VHDL compiler and simulator, IEEE 1076-2002, written in ADA
-  * [nvc](https://github.com/nickg/nvc) ⭐ 909 | 🐛 153 | 🌐 C | 📅 2026-11-28 - GPLv3 VHDL compiler and simulator, IEEE 1076-2002, written in C
+  * [GHDL](https://github.com/ghdl/ghdl) ⭐ 2,938 | 🐛 335 | 🌐 VHDL | 📅 2026-11-28 - VHDL compiler and simulator, IEEE 1076-2002, written in ADA
+  * [nvc](https://github.com/nickg/nvc) ⭐ 909 | 🐛 152 | 🌐 C | 📅 2026-11-29 - GPLv3 VHDL compiler and simulator, IEEE 1076-2002, written in C
 * chisel/firrtl
   * [essent](https://github.com/ucsc-vama/essent) ⭐ 196 | 🐛 0 | 🌐 Scala | 📅 2026-08-04 - firrtl to optimized C++ transpiler
   * [treadle](https://github.com/chipsalliance/treadle) ⚠️ Archived - firrtl simulator written in Scala
@@ -33,7 +33,7 @@ A curated list of amazingly awesome hardware description language projects.
 * VHDL
   * [Open Logic](https://github.com/open-logic/open-logic) ⭐ 1,040 | 🐛 13 | 🌐 VHDL | 📅 2026-11-13 - VHDL Standard Library (FIFOs, CDCs, fixed-point math, etc.)
 * System Verilog
-  * [Taxi Transport Library](https://github.com/fpganinja/taxi) ⭐ 1,029 | 🐛 38 | 🌐 SystemVerilog | 📅 2026-08-28 - System Verilog standard library
+  * [Taxi Transport Library](https://github.com/fpganinja/taxi) ⭐ 1,030 | 🐛 38 | 🌐 SystemVerilog | 📅 2026-08-28 - System Verilog standard library
 
 ## Meta HDL and Transpilers
 
@@ -45,7 +45,7 @@ A curated list of amazingly awesome hardware description language projects.
   * [ROHD](https://github.com/intel/rohd) ⭐ 499 | 🐛 66 | 🌐 Dart | 📅 2026-11-27 - A framework for hardware description and verification, 2021+
 
 * Haskell
-  * [CλaSH](https://github.com/clash-lang/clash-compiler) ⭐ 1,636 | 🐛 398 | 🌐 Haskell | 📅 2026-11-26 - A functional hardware description language
+  * [CλaSH](https://github.com/clash-lang/clash-compiler) ⭐ 1,636 | 🐛 399 | 🌐 Haskell | 📅 2026-11-26 - A functional hardware description language
   * [Bluespec](https://github.com/B-Lang-org/bsc) ⭐ 1,153 | 🐛 402 | 🌐 Haskell | 📅 2026-11-06 - Compiler, simulator, and tools for the Bluespec Hardware Description Language.
   * [sv2v](https://github.com/zachjs/sv2v) ⭐ 765 | 🐛 46 | 🌐 Haskell | 📅 2026-08-18 - SystemVerilog to Verilog conversion
   * [concat](https://github.com/conal/concat) ⭐ 463 | 🐛 38 | 🌐 Haskell | 📅 2024-02-28 Haskell to hardware, 2016+
@@ -66,22 +66,22 @@ A curated list of amazingly awesome hardware description language projects.
   * [Julia-Verilog](https://github.com/interplanetary-robot/Verilog.jl) ⭐ 52 | 🐛 2 | 🌐 Julia | 📅 2017-04-18 - a Verilog-generation DSL for Julia., 2017
 
 * OCaml
-  * [Hardcaml](https://github.com/janestreet/hardcaml/blob/master/docs/index.mdx) ⭐ 1,192 | 🐛 11 | 🌐 OCaml | 📅 2026-11-03 An OCaml library for designing hardware, complete with testing and simulation tools.
+  * [Hardcaml](https://github.com/janestreet/hardcaml/blob/master/docs/index.mdx) ⭐ 1,193 | 🐛 11 | 🌐 OCaml | 📅 2026-11-03 An OCaml library for designing hardware, complete with testing and simulation tools.
 
 * Kotlin
   * [Verik](https://github.com/frwang96/verik) ⭐ 47 | 🐛 0 | 🌐 Kotlin | 📅 2022-12-24 HDL for design and verification. generates SV. UVM.
 
 * Python
-  * [Amaranth](https://github.com/amaranth-lang/amaranth) ⭐ 2,137 | 🐛 132 | 🌐 Python | 📅 2026-09-18 (previously nMigen) - A refreshed Python toolbox for building complex digital hardware, 2018+
+  * [Amaranth](https://github.com/amaranth-lang/amaranth) ⭐ 2,139 | 🐛 132 | 🌐 Python | 📅 2026-09-18 (previously nMigen) - A refreshed Python toolbox for building complex digital hardware, 2018+
   * [migen](https://github.com/m-labs/migen) ⚠️ Archived - Meta HDL, 2011+
   * [MyHDL](https://github.com/myhdl/myhdl) ⭐ 1,131 | 🐛 132 | 🌐 Python | 📅 2026-09-14 - Process based HDL, verification framework included, 2004+
-  * [veriloggen](https://github.com/PyHDI/veriloggen) ⭐ 326 | 🐛 26 | 🌐 Python | 📅 2026-03-08 - Python, Verilog centric meta HDL with HLS like features, 2015-?
+  * [veriloggen](https://github.com/PyHDI/veriloggen) ⭐ 327 | 🐛 26 | 🌐 Python | 📅 2026-03-08 - Python, Verilog centric meta HDL with HLS like features, 2015-?
   * [PyRTL](https://github.com/UCSBarchlab/PyRTL) ⭐ 307 | 🐛 23 | 🌐 Python | 📅 2026-11-04 - Meta HDL, simulator suitable for research.
   * [magma](https://github.com/phanrahan/magma/) ⭐ 265 | 🐛 195 | 🌐 Python | 📅 2024-10-19 - Meta HDL, 2017+
   * [PyMTL](https://github.com/cornell-brg/pymtl) ⭐ 247 | 🐛 81 | 🌐 Python | 📅 2019-10-27 - Process based HDL, verification framework included, 2014+
   * [HWT](https://github.com/Nic30/hwt) ⭐ 229 | 🐛 11 | 🌐 Python | 📅 2026-10-16 Meta HDL, verification env. IP-core generator, analysis tools, HDL glue
   * [garnet](https://github.com/StanfordAHA/garnet) ⭐ 120 | 🐛 79 | 🌐 Python | 📅 2026-11-26 Coarse-Grained Reconfigurable Architecture generator based on magma, 2018+
-  * [Hdl21](https://github.com/dan-fritchman/Hdl21) ⭐ 96 | 🐛 48 | 🌐 Python | 📅 2026-02-17 - Analog HDL in Python
+  * [Hdl21](https://github.com/dan-fritchman/Hdl21) ⭐ 97 | 🐛 48 | 🌐 Python | 📅 2026-02-17 - Analog HDL in Python
   * [PyHGL](https://github.com/PyHGL/pyhgl) ⭐ 36 | 🐛 0 | 🌐 Python | 📅 2023-05-26 - Meta HDL, three-state event-driven simulation, 2022+
   * [PyXHDL](https://github.com/davidel/pyxhdl) ⭐ 31 | 🐛 0 | 🌐 VHDL | 📅 2026-05-18 - Python Frontend For VHDL And Verilog, 2023+
   * [GateForge](https://github.com/vagran/GateForge) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2025-04-06 - Meta HDL, 2025+
@@ -99,8 +99,8 @@ A curated list of amazingly awesome hardware description language projects.
   * [Spade](https://gitlab.com/spade-lang/spade) - A hardware description language inspired by modern software languages like Rust.
 
 * Scala
-  * [chisel](https://github.com/freechipsproject/chisel3) ⭐ 4,843 | 🐛 512 | 🌐 Scala | 📅 2026-11-25 - Meta HDL, 2012+
-  * [SpinalHDL](https://github.com/SpinalHDL/SpinalHDL) ⭐ 2,066 | 🐛 204 | 🌐 Scala | 📅 2026-11-27 - Meta HDL 2012+
+  * [chisel](https://github.com/freechipsproject/chisel3) ⭐ 4,845 | 🐛 512 | 🌐 Scala | 📅 2026-11-25 - Meta HDL, 2012+
+  * [SpinalHDL](https://github.com/SpinalHDL/SpinalHDL) ⭐ 2,066 | 🐛 205 | 🌐 Scala | 📅 2026-11-27 - Meta HDL 2012+
   * [DFHDL](https://dfianthdl.github.io/) - Multi-abstraction Meta HDL, 2021+
 
 * C#
@@ -133,8 +133,8 @@ A curated list of amazingly awesome hardware description language projects.
 
 ## Other HDL languages
 
-* [Silice](https://github.com/sylefeb/Silice) ⭐ 1,431 | 🐛 70 | 🌐 C++ | 📅 2026-11-27 - A language for hardcoding algorithms into FPGA hardware
-* [act](https://github.com/asyncvlsi/act) ⭐ 131 | 🐛 3 | 🌐 C++ | 📅 2026-11-28 - asynchronous circuit/compiler tools
+* [Silice](https://github.com/sylefeb/Silice) ⭐ 1,431 | 🐛 70 | 🌐 C++ | 📅 2026-11-29 - A language for hardcoding algorithms into FPGA hardware
+* [act](https://github.com/asyncvlsi/act) ⭐ 131 | 🐛 2 | 🌐 C++ | 📅 2026-11-28 - asynchronous circuit/compiler tools
 * [ORD](https://github.com/tub-msc/ordec) ⭐ 125 | 🐛 7 | 🌐 Python | 📅 2026-11-27 - Python-superset HDL for analog and mixed-signal IC design entry, part of the open-source ORDeC design platform
 * [autopiper](https://github.com/google/autopiper) ⚠️ Archived
 * [AnvilHDL](https://github.com/kisp-nus/anvil) ⭐ 41 | 🐛 28 | 🌐 OCaml | 📅 2026-11-25 - 2025+, An HDL designed to help avoid common bugs while allowing low-level control through a Rust-like type system
@@ -144,7 +144,7 @@ A curated list of amazingly awesome hardware description language projects.
 
 * [firrtl](https://github.com/freechipsproject/firrtl) ⚠️ Archived - 2016-?, Flexible Intermediate Representation for RTL
 * [LLHD](https://github.com/fabianschuiki/llhd) ⭐ 436 | 🐛 39 | 🌐 Rust | 📅 2022-04-20 - Low Level Hardware Description — A foundation for building hardware design tools
-* [lgraph](https://github.com/masc-ucsc/lgraph) ⭐ 260 | 🐛 2 | 🌐 C++ | 📅 2026-11-28 - 2017-?, A Multi-Language Synthesis and Simulation IR for Hardware Design
+* [lgraph](https://github.com/masc-ucsc/lgraph) ⭐ 260 | 🐛 2 | 🌐 C++ | 📅 2026-11-29 - 2017-?, A Multi-Language Synthesis and Simulation IR for Hardware Design
 * [coreir](https://github.com/rdaly525/coreir) ⭐ 106 | 🐛 156 | 🌐 C++ | 📅 2022-06-27 - 2016-?, LLVM HW compiler## License
 * [VLSIR](https://github.com/Vlsir/Vlsir) ⭐ 40 | 🐛 30 | 🌐 TypeScript | 📅 2026-02-15 - IC Interchange Formats, defined in Google Protobuf SDL
 * [CIRCT](https://circt.llvm.org) - 2020+, LLVM / MLIR framework "Circuit IR Compilers and Tools"
@@ -152,14 +152,14 @@ A curated list of amazingly awesome hardware description language projects.
 
 ## Synthesis tools
 
-* [yosys](https://github.com/YosysHQ/yosys) ⭐ 4,932 | 🐛 602 | 🌐 C++ | 📅 2026-11-28 - RTL synthesis framework
-* [vtr-verilog-to-routing](https://github.com/verilog-to-routing/vtr-verilog-to-routing) ⭐ 1,287 | 🐛 144 | 🌐 C++ | 📅 2026-11-28
+* [yosys](https://github.com/YosysHQ/yosys) ⭐ 4,934 | 🐛 602 | 🌐 C++ | 📅 2026-11-28 - RTL synthesis framework
+* [vtr-verilog-to-routing](https://github.com/verilog-to-routing/vtr-verilog-to-routing) ⭐ 1,287 | 🐛 145 | 🌐 C++ | 📅 2026-11-28
 
 ## Visualization and Documentation generators
 
-* [wavedrom](https://github.com/drom/wavedrom) ⭐ 3,532 | 🐛 210 | 🌐 JavaScript | 📅 2026-10-25 - Javascript wave graph visualizer for documentations and sim.
+* [wavedrom](https://github.com/drom/wavedrom) ⭐ 3,532 | 🐛 210 | 🌐 JavaScript | 📅 2026-11-29 - Javascript wave graph visualizer for documentations and sim.
 * [netlistsvg](https://github.com/nturley/netlistsvg) ⭐ 845 | 🐛 55 | 🌐 JavaScript | 📅 2024-01-25 - Javascript schematic visualizer
-* [bitfield](https://github.com/drom/bitfield) ⭐ 397 | 🐛 19 | 🌐 JavaScript | 📅 2026-10-25 - Javascript bit field diagram renderer
+* [bitfield](https://github.com/drom/bitfield) ⭐ 397 | 🐛 19 | 🌐 JavaScript | 📅 2026-11-29 - Javascript bit field diagram renderer
 * [d3-hwschematic](https://github.com/Nic30/d3-hwschematic) ⭐ 125 | 🐛 20 | 🌐 JavaScript | 📅 2026-05-13 - Javascript hierarchical schematic visualizer for HDLs
 * [d3-wave](https://github.com/Nic30/d3-wave) ⭐ 68 | 🐛 6 | 🌐 TypeScript | 📅 2026-06-09 - Javascript wave graph visualizer for RTL simulations
 * [sphinx-hwt](https://github.com/Nic30/sphinx-hwt) ⭐ 12 | 🐛 5 | 🌐 Python | 📅 2025-11-12 - Plugin for sphinx documentation generator which adds schematic into html documentation.
@@ -167,18 +167,18 @@ A curated list of amazingly awesome hardware description language projects.
 
 ## HDL parsers
 
-* [slang](https://github.com/MikePopoloski/slang) ⭐ 1,193 | 🐛 13 | 🌐 C++ | 📅 2026-11-27 - SystemVerilog compiler and language service.
-* [pyverilog](https://github.com/PyHDI/Pyverilog) ⭐ 802 | 🐛 82 | 🌐 Python | 📅 2024-06-15 - Python-based Hardware Design Processing Toolkit for Verilog HDL
+* [slang](https://github.com/MikePopoloski/slang) ⭐ 1,194 | 🐛 15 | 🌐 C++ | 📅 2026-11-29 - SystemVerilog compiler and language service.
+* [pyverilog](https://github.com/PyHDI/Pyverilog) ⭐ 803 | 🐛 82 | 🌐 Python | 📅 2024-06-15 - Python-based Hardware Design Processing Toolkit for Verilog HDL
 * [rust\_hdl](https://github.com/kraigher/rust_hdl) ⭐ 517 | 🐛 91 | 🌐 Rust | 📅 2026-11-26 - VHDL parser and language server written in Rust
 * [sv-parser](https://github.com/dalance/sv-parser) ⭐ 482 | 🐛 41 | 🌐 Rust | 📅 2026-06-10 -  IEEE 1800-2017 System Verilog Parser written in Rust
-* [Surelog](https://github.com/chipsalliance/Surelog) ⭐ 481 | 🐛 48 | 🌐 C++ | 📅 2026-11-28 - SystemVerilog 2017 Pre-processor, Parser, Elaborator, UHDM Compiler. Provides IEEE Design/TB C/C++ VPI and Python AST API.
+* [Surelog](https://github.com/chipsalliance/Surelog) ⭐ 482 | 🐛 48 | 🌐 C++ | 📅 2026-11-30 - SystemVerilog 2017 Pre-processor, Parser, Elaborator, UHDM Compiler. Provides IEEE Design/TB C/C++ VPI and Python AST API.
 * [hdlConvertor](https://github.com/Nic30/hdlConvertor) ⭐ 337 | 🐛 32 | 🌐 C++ | 📅 2025-06-30 - Fast (System) Verilog/VHDL parser written as C++ extension for Python
 * [pyVHDLParser](https://github.com/Paebbels/pyVHDLParser) ⭐ 86 | 🐛 27 | 🌐 Python | 📅 2026-11-15 - VHDL parser written in Python
 * [verible](https://chipsalliance.github.io/verible/) - Verible provides a SystemVerilog parser, style-linter, and formatter.
 
 ## Other Simulation tools
 
-* [cocotb](https://github.com/potentialventures/cocotb) ⭐ 2,591 | 🐛 399 | 🌐 Python | 📅 2026-11-27 - A coroutine based co-simulation library for writing VHDL and Verilog testbenches in Python
+* [cocotb](https://github.com/potentialventures/cocotb) ⭐ 2,593 | 🐛 401 | 🌐 Python | 📅 2026-11-27 - A coroutine based co-simulation library for writing VHDL and Verilog testbenches in Python
 * [uvvm](https://github.com/UVVM/UVVM) ⭐ 472 | 🐛 8 | 🌐 VHDL | 📅 2026-11-10 - A free and Open Source Methodology and Library for VHDL verification of FPGA and ASIC.
 * [midas](https://github.com/ucb-bar/midas) ⭐ 103 | 🐛 8 | 🌐 Scala | 📅 2019-11-22 - FPGA-Accelerated Simulation Framework Automatically Transforming Arbitrary RTL
 * [osvvm](https://github.com/OSVVM/OsvvmLibraries) ⭐ 89 | 🐛 5 | 📅 2026-11-22 -  A VHDL verification framework, verification utility library, verification component library, and a simulator independent scripting flow
@@ -221,4 +221,4 @@ To the extent possible under law, [Aliaksei Chapyzhenka](http://drom.io) has wai
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
